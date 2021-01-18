@@ -8,6 +8,6 @@ Evolution of Windows Operating System
 
 4. Windows 3.0 (1990)
 
-5. OS/2
+5. OS/2 (1992)
 
-6. Windows 3.1x
+6. Windows 3.1x (1992)
