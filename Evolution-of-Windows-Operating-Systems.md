@@ -1,6 +1,5 @@
-Evolution of Windows Wiki
 
- Table of Contents 
+    Table of Contents 
 
 Page 1: Windows Versions 1.0 - Windows 3.1x
 
