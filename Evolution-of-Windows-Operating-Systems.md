@@ -2,7 +2,7 @@ Evolution of Windows Operating Systems
 
 
 1. Windows 1.0 (1985)
-The first version of Windows, Windows 1.0, was released on November 20th 1985. It was a graphical user interface that ran on top of MS-DOS. It included the following features: a simple graphics program called Windows Paint; a word processor called Windows Write; an appointment calendar; a card filer; a notepad; a clock; a control panel; a computer terminal; clipboard; and RAM driver as well as a game called Reversi.
+The first version of Windows was released on November 20th 1985. It was a graphical user interface that ran on top of MS-DOS. It included the following features: a simple graphics program called Windows Paint; a word processor called Windows Write; an appointment calendar; a card filer; a notepad; a clock; a control panel; a computer terminal; clipboard; and RAM driver as well as a game called Reversi.
 
 2. Windows 2.X (1987)
 Version 2.0 was released December 1987. It was this version 2.0 that added Excel and Word for Windows.  Windows 2.0x used the real- mode memory model, which gave it a maximum of 1 megabyte of memory.
